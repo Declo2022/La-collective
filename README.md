@@ -1,5 +1,8 @@
 # African College
 
+**Boutique : [africancollege.store](https://africancollege.store)** ·
+Journal : [Le Semestre](https://africancollege.store/blogs/journal/le-semestre-automne-2026)
+
 Marque e-commerce **culturelle / collectif d'artistes** sur Shopify. Stratégie :
 **acheter les commodités (SaaS best-in-class), construire uniquement le
 différenciant** — le contenu de marque et la couche de données/pilotage
